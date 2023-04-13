@@ -121,10 +121,26 @@ include:
   - _pages
   - CNAME
   - .nojekyll
+
+  # exclude:
+#   - Gemfile
+#   - Gemfile.lock
+#   - node_modules
+#   - vendor/bundle/
+#   - vendor/cache/
+#   - vendor/gems/
+#   - vendor/ruby/
+
 exclude:
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - staticman.yml
+#
   - .asset-cache
   - .bundle
   - .jekyll-assets-cache
@@ -152,6 +168,7 @@ keep_files:
   - .svn
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+
 
 
 # Conversion

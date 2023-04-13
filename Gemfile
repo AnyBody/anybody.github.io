@@ -2,7 +2,7 @@ source "https://rubygems.org"
 
 gem "tzinfo-data"
 
-gem "jekyll", "~> 3.5"
+gem "jekyll", "3.9.3"
 gem "minimal-mistakes-jekyll", '4.24.0'
 #gem "html-proofer"
 gem "webrick", "~> 1.7"
