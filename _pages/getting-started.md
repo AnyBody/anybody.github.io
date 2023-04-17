@@ -1,5 +1,5 @@
 ---
-title: "Getting Started"
+title: "Quick-Start guide"
 layout: single
 permalink: /getting-started/
 toc: true
@@ -44,10 +44,35 @@ gallery:
     title: "Simulating a Motion (Intro 9/9)"
 ---
 
-## Introductory video series
+AnyBody™️ system consist of two main component.
+
+* The AnyBody Modeling System (AMS): The software system for buiding and analysing models.
+* AnyBody Managed Model Repository (AMMR): A collection of body models and examples.
+
+When you download AnyBody you get both components, and a number of help resources to get you started. Select the menu `Help -> Documentaion Home` to find out more. 
+
+## Important online resources
+
+Additionally, there are a few important resources which are also available online.
+
+* <a href="https://anyscript.org/tutorials" target="_blank">The AnyBody Tutorials.</a>
+* <a href="https://anyscript.org/ammr-doc" target="_blank">AMMR Documentation</a>
+* [Webcasts on the AnyBodyTech Youtube channel.](https://www.youtube.com/playlist?list=PLFfwPdNH_Wt1O7mQer16JBmax9ImTScMC)
+
+
+## Other resources: 
+
+### PhD courses: 
+
+Every year in Europe there are a few PhD courses on musculoskeletal modeling which use the AnyBody modeling System as part of the course. These courses are free for academics and very usefull to learn the concepts The courses are usually hosted by [Aalborg University](http://www.biomechanics.m-tech.aau.dk/) in Denmark and [OTH Regensburg](https://www.oth-regensburg.de/?id=1166) in Germany.
+
+
+### Introductory video series
 
 If you have never done musculoskeletal modeling with the [AnyBody Modeling System (AMS)](http://anybodytech.com/) check out the series of short introductory videos below. 
-{: .notice--primary}
+
+This video series was created with an older version of AnyBody. It looks a little different but the theory and concepts explained still apply.
+{: .notice--info}
 
 {% include gallery caption="AnyBody Introductory video serie" %}
 
@@ -83,18 +108,4 @@ The AMMR repository on GitHub is only a mirror of the `main` branch.{% endcommen
 Development takes place in a closed source-controlled repository to protect
 academic contributors who also often need to publish their models before
 release. Access to the closed repository is usually given on request.
-
-
-## Other resources 
-
-Besides the videos there are a number of valuable resources for helping new and existing users. 
-
-The most important are:
-
-* <a href="https://anyscript.org/tutorials" target="_blank">The AnyBody tutorials.</a>
-* <a href="https://anyscript.org/ammr-doc" target="_blank">AMMR documentation</a>
-* [Webcasts on the AnyBodyTech Youtube channel.](https://www.youtube.com/playlist?list=PLFfwPdNH_Wt1O7mQer16JBmax9ImTScMC)
-
-There also one or two PhD courses on musculoskeletal modeling every year in Europe, which use the AnyBody modeling System in the course. The courses are usually hosted by [Aalborg University](http://www.biomechanics.m-tech.aau.dk/) in Denmark and [OTH Regensburg](https://www.oth-regensburg.de/?id=1166) in Germany. 
-
 

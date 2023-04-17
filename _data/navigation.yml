@@ -20,10 +20,10 @@ main:
   - title: 'AnyScript Wiki'
     url: https://github.com/AnyBody/support/wiki
 
-  - title: 'Repositories'
+  - title: 'GitHub'
     url: https://github.com/AnyBody/
 
-  - title: 'Youtube channel <i class="fab fa-youtube" aria-hidden="true"></i>'
+  - title: 'YouTube <i class="fab fa-youtube" aria-hidden="true"></i>'
     url: https://www.youtube.com/user/anybodytech
 
 
