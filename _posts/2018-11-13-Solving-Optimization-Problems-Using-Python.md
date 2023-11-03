@@ -38,7 +38,7 @@ which describes the content of this post in
 detail.
 
 As part of the post we will show how to integrate the [Scipy](https://docs.scipy.org/doc/scipy/reference/index.html) optimization package
-`Scipy.optimize.minimize` by running the [Anybody 2D bike model](https://anyscript.org/ammr-doc/auto_examples/Sports/plot_BikeModel2D.html#sphx-glr-auto-examples-sports-plot-bikemodel2d-py) from Python, using the AnyPyTools package.
+`Scipy.optimize.minimize` by running the [Anybody 2D bike model](https://anyscript.org/ammr/auto_examples/Sports/plot_BikeModel2D.html#sphx-glr-auto-examples-sports-plot-bikemodel2d-py) from Python, using the AnyPyTools package.
 
 <figure class="align-center" style="width: 550px">
   <img src="/assets/images/posts/2DBikeModel.jpg" alt="2D Bike Model">

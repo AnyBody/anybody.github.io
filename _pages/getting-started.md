@@ -56,7 +56,7 @@ When you download AnyBody you get both components, and a number of help resource
 Additionally, there are a few important resources which are also available online.
 
 * <a href="https://anyscript.org/tutorials" target="_blank">The AnyBody Tutorials.</a>
-* <a href="https://anyscript.org/ammr-doc" target="_blank">AMMR Documentation</a>
+* <a href="https://anyscript.org/ammr" target="_blank">AMMR Documentation</a>
 * [Webcasts on the AnyBodyTech Youtube channel.](https://www.youtube.com/playlist?list=PLFfwPdNH_Wt1O7mQer16JBmax9ImTScMC)
 
 
@@ -85,7 +85,7 @@ There are different ways to get the AnyBody Managed Model Repository (AMMR).
 The AMMR comes bundled with the [AnyBody Modeling System](https://www.anybodytech.com/software/ams/).
 This the recommended way to install the AMMR, to ensure compatibility between AMMR and the AnyBody Modeling System. 
 
-**See also:** The [detailed guide](https://anyscript.org/ammr-doc/ammr_installation.html) on how install 
+**See also:** The [detailed guide](https://anyscript.org/ammr/ammr_installation.html) on how install 
 the AMMR from AnyBody Modeling system.
 {: .notice--info}
 
