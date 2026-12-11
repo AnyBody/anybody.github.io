@@ -1,0 +1,6 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.5; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.5rem; }
+a { color: #1762a1; }
+@media (prefers-color-scheme: dark) { a { color: #8bc6ff; } }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+[hidden] { display: none !important; }
